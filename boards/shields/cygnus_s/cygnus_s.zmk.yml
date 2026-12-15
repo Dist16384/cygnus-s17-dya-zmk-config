@@ -1,0 +1,12 @@
+file_format: "1"
+id: cygnus_s
+name: Cygnus-S
+type: shield
+requires: [seeed_xiao]
+features:
+  - keys
+  - encoder
+  - studio
+siblings:
+  - cygnus_s_left
+  - cygnus_s_right

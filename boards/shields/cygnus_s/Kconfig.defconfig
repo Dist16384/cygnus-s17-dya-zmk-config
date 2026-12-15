@@ -1,0 +1,16 @@
+if SHIELD_CYGNUS_S_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "Cygnus-S"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_CYGNUS_S_LEFT || SHIELD_CYGNUS_S_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

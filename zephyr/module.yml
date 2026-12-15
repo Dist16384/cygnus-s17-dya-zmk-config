@@ -1,0 +1,4 @@
+name: cygnus_s
+build:
+  settings:
+    board_root: .
